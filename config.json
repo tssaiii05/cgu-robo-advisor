@@ -1,0 +1,62 @@
+{
+  "project_name": "CGU FinTech Dynamic Robo-Advisor",
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "TLT",
+    "GLD",
+    "VNQ"
+  ],
+  "asset_labels": {
+    "SPY": "美國大型股 ETF (S&P 500)",
+    "QQQ": "美國科技成長 ETF (Nasdaq-100)",
+    "TLT": "美國 20+ 年期公債 ETF",
+    "GLD": "黃金商品 ETF",
+    "VNQ": "美國不動產信託 REIT ETF"
+  },
+  "start_date": "2019-01-01",
+  "end_date": "2026-01-01",
+  "initial_capital": 100000.0,
+  "rebalance_freq": "Q",
+  "rolling_window": 252,
+  "fee_rate": 0.001,
+  "fractional_shares": true,
+  "rf": 0.04,
+  "tau": 0.05,
+  "trading_days": 252,
+  "random_seed": 42,
+  "w_mkt_fixed": {
+    "SPY": 0.4,
+    "QQQ": 0.2,
+    "TLT": 0.2,
+    "GLD": 0.12,
+    "VNQ": 0.08
+  },
+  "bl_views": [
+    {
+      "name": "觀點 1 (相對): QQQ 優於 SPY",
+      "type": "relative",
+      "long": "QQQ",
+      "short": "SPY",
+      "q": 0.02,
+      "confidence": 0.55
+    },
+    {
+      "name": "觀點 2 (相對): GLD 優於 TLT",
+      "type": "relative",
+      "long": "GLD",
+      "short": "TLT",
+      "q": 0.015,
+      "confidence": 0.5
+    },
+    {
+      "name": "觀點 3 (絕對): SPY 年化超額報酬",
+      "type": "absolute",
+      "long": "SPY",
+      "short": null,
+      "q": 0.07,
+      "confidence": 0.6
+    }
+  ],
+  "default_persona": "balanced_planner"
+}
