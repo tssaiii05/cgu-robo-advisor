@@ -1,0 +1,116 @@
+{
+  "schema_version": "CGU-DFT-InvestorProfile-v3.0",
+  "generated_at": "DETERMINISTIC",
+  "pillar_1_traditional_risk": {
+    "age_group": 35,
+    "experience_level": 3,
+    "primary_goal": "growth",
+    "max_loss_tolerance_pct": 20,
+    "subjective_risk_tolerance_1_to_5": 3,
+    "baseline_risk_score": 62
+  },
+  "pillar_2_financial_capacity": {
+    "monthly_cash_flow_tier": 4,
+    "investable_assets_tier": 3,
+    "time_horizon_tier": 4,
+    "liquidity_need_1_to_4": 1,
+    "debt_to_income_pct": 10,
+    "financial_capacity_score": 93
+  },
+  "pillar_3_behavioral_nlp": {
+    "raw_responses": {
+      "scenario_market_drop_20pct": "我會先檢視持股基本面與總經環境。如果是系統性市場回檔，我會按照原本的資產配置紀律分批逢低加碼，因為長期趨勢依然向上，不需要恐慌殺低。",
+      "scenario_volatility_feeling": "雖然每天新聞都在報大漲大跌，但因為我有預留一年緊急預備金，且採取全球分散配置，目前心情非常平穩，不會每天盯盤影響工作。",
+      "scenario_peer_fomo_30pct": "替朋友開心，但不會因此盲目追高單一熱門題材。每個人的風險承受度不同，我會維持自己的核心策略，嚴守再平衡紀律。"
+    },
+    "behavioral_indicators_0_to_100": {
+      "anxiety": 16,
+      "loss_aversion": 10,
+      "confidence": 96,
+      "herding": 55,
+      "overconfidence": 16
+    },
+    "detected_nlp_features": [
+      {
+        "trait": "anxiety",
+        "keyword": "恐慌"
+      },
+      {
+        "trait": "anxiety",
+        "keyword": "盯盤"
+      },
+      {
+        "trait": "confidence",
+        "keyword": "紀律"
+      },
+      {
+        "trait": "confidence",
+        "keyword": "基本面"
+      },
+      {
+        "trait": "confidence",
+        "keyword": "長期"
+      },
+      {
+        "trait": "confidence",
+        "keyword": "分批"
+      },
+      {
+        "trait": "confidence",
+        "keyword": "加碼"
+      },
+      {
+        "trait": "confidence",
+        "keyword": "配置"
+      },
+      {
+        "trait": "confidence",
+        "keyword": "平穩"
+      },
+      {
+        "trait": "confidence",
+        "keyword": "分散"
+      },
+      {
+        "trait": "confidence",
+        "keyword": "再平衡"
+      },
+      {
+        "trait": "herding",
+        "keyword": "追高"
+      },
+      {
+        "trait": "herding",
+        "keyword": "熱門"
+      },
+      {
+        "trait": "herding",
+        "keyword": "朋友"
+      },
+      {
+        "trait": "herding",
+        "keyword": "題材"
+      }
+    ],
+    "behavioral_stability_score": 78
+  },
+  "dynamic_profile_synthesis": {
+    "composite_risk_score": 78,
+    "investor_type_code": "AGGRESSIVE_OPPORTUNIST",
+    "investor_type_label": "積極衝刺型 (Aggressive Opportunist)",
+    "risk_rating": "RR5 · 積極衝刺級",
+    "behavioral_modifier": "紀律穩健型 · Emotionally Disciplined",
+    "emotional_state": "沉著紀律 Disciplined & Confident",
+    "capacity_appetite_gap": -31,
+    "strategy_params": {
+      "delta": 1.2,
+      "equity_cap": 0.95,
+      "defensive_floor": 0.05,
+      "single_cap": 0.65,
+      "qqq_cap": 0.65,
+      "guardrail_notes": [
+        "未觸發額外行為偏誤懲罰，採用標準原型參數與定期再平衡。"
+      ]
+    }
+  }
+}

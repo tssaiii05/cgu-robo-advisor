@@ -1,0 +1,17 @@
+{
+  "source": "YAHOO_FINANCE_AUTO_ADJUST",
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "TLT",
+    "GLD",
+    "VNQ"
+  ],
+  "requested_start": "2019-01-01",
+  "requested_end": "2026-01-01",
+  "actual_start": "2019-01-02",
+  "actual_end": "2025-12-31",
+  "rows": 1760,
+  "data_hash": "9f1437287ca72f5e",
+  "downloaded_at_utc": "2026-12-20T18:18:26.152088+00:00"
+}
